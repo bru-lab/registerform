@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.container__title{
+    margin-bottom: 8px;
+    font-size: 36px;
+    text-align: center;
+    font-family: 'Montserrat', sans-serif;
+
+}
+
+.container__text {
+    font-size: 24px;
+    margin-bottom: 10px;
+    font-family: 'Montserrat', sans-serif;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    box-sizing: border-box;
+    color: #f1f1f1;
+    font-weight: 600;
+    font-family: 'Montserrat', sans-serif;
+    background-color: #E8D4B7;
+}
+
+input[type='text'],input[type='password'], input[type='email'] {
+    width: 100%;
+    padding: 20px;
+    background-color: #f1f1f1;
+    margin: 10px 0 20px 0;
+    border-radius: 10px;
+    border: none;
+}
+
+input[type='text']:hover,input[type='password']:hover, input[type='email']:hover {
+    background-color: aliceblue;
+    font-family: 'Montserrat', sans-serif;
+}
+
+
+
+.container{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    background-color: #6A0066;
+    height: 600px;
+    width: 600px;
+    padding: 20px;
+    border-radius: 16px;
+    
+    
+    
+}
+
+#btn{
+    text-align: center;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    margin-top: 20px;
+    font-family: 'Montserrat', sans-serif;
+
+}
+
+.container__signin{
+    margin-top: 20px;
+    text-align: center;
+    
+}
+
+.container__link{
+    color: #f1f1f1;
+}
